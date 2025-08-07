@@ -9,25 +9,25 @@ const Services = () => {
   const SERVICES_ARRAY = [
     {
       name: "Sustainability & Ethical Leadership",
-      image: "https://res.cloudinary.com/dsnpowjl5/image/upload/v1752224506/2_buocmv.png",
+      image: "https://res.cloudinary.com/dsnpowjl5/image/upload/v1752228755/10_muabjc.jpg",
       des: "Championing sustainability and ethics as core drivers of business success and team culture.",
       id: 1,
     },
     {
       name: "AI & Automation",
-      image: "https://res.cloudinary.com/dsnpowjl5/image/upload/v1752224506/1_zu0bj0.png",
+      image: "https://res.cloudinary.com/dsnpowjl5/image/upload/v1752228755/12_cqcg7w.jpg",
       des: "I design AI-powered solutions and automation systems that simplify processes and amplify impact.",
       id: 2,
     },
     {
       name: "Digital Product Creation",
-      image: "https://res.cloudinary.com/dsnpowjl5/image/upload/v1752224506/3_s7adhc.png",
+      image: "https://res.cloudinary.com/dsnpowjl5/image/upload/v1752228754/14_nfozll.jpg",
       des: "Crafting impactful digital products through seamless design and technology integration.",
       id: 3,
     },
     {
       name: "Web & App Development",
-      image: "https://res.cloudinary.com/dsnpowjl5/image/upload/v1752224506/4_a8ee6w.png",
+      image: "https://res.cloudinary.com/dsnpowjl5/image/upload/v1752228755/15_eim5pt.jpg",
       des: "Develops responsive websites and scalable apps with seamless performance and user-first design.",
       id: 4,
     },
