@@ -16,14 +16,13 @@ const Navbar = () => {
     { name: "Contact Me", link: "#contact" },
   ];
 
-  const LOGO_URL =
-    "https://visiontech.world/_next/image?url=%2Fvisiontech-logo-no-background.png&w=640&q=75";
+  
 
   return (
     <nav className="w-11/12 max-w-6xl mx-auto py-4 flex justify-between items-center relative z-50">
       {/* Logo */}
       <img
-        src={LOGO_URL}
+        src="/image/logo.webp"
         alt="VisionTech Logo"
         className="h-10 w-auto object-contain"
       />
@@ -32,7 +31,7 @@ const Navbar = () => {
       <div className="hidden md:flex gap-6">
         {NavBar_Array.map((navlink) => (
           <Link key={navlink.name} href={navlink.link}>
-            <span className="cursor-pointer font-medium text-gray-800 hover:text-[#A20895] transition-colors duration-300">
+            <span className="cursor-pointer  text-base sm:text-lg font-bold text-gray-800 hover:text-[#A20895] transition-colors duration-300">
               {navlink.name}
             </span>
           </Link>

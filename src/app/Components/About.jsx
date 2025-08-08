@@ -10,13 +10,13 @@ const About = () => {
       name: "AmbitionBox",
       link: "https://www.ambitionbox.com/reviews/visiontech-academy-reviews",
       rating: 4.6,
-      logo: "/logos/ambitionboxlogo.jpg",
+      logo: "/image/ambitionboxlogo.webp",
     },
     {
       name: "Crunchbase",
       link: "https://www.crunchbase.com/organization/visiontech-academy",
       rating: 4.0,
-      logo: "/logos/crunchbaselogo.jpg",
+      logo: "/image/crunchbaselogo.webp",
     },
   ];
 
@@ -52,7 +52,7 @@ const About = () => {
         className="flex justify-center "
       >
         <img
-          src="image/VINAYR.jpg"
+          src="image/VINAYR.webp"
           alt="Vinay Teja"
           className="w-full max-w-[500px] rounded-3xl hover:scale-105 transition-transform duration-300 object-cover"
         />

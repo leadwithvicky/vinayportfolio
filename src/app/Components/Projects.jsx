@@ -21,7 +21,7 @@ const Projects = () => {
       {/* Project Showcase */}
       <div className="mt-10 w-full my-10 border border-[#EE09CB] border-x-4 sm:border-x-8 rounded-2xl overflow-hidden shadow-2xl">
         <img
-          src="/image/visiontech_website.png"
+          src="/image/visiontech_website.webp"
           alt="VisionTech Website"
           className="w-full object-cover"
         />
